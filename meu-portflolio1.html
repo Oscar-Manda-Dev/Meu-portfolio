@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portfólio-frontend-dev-Óscar-Manda</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-on-surface": "#0f172a",
+                        "on-surface": "#f1f5f9",
+                        "on-background": "#f8fafc",
+                        "on-tertiary-container": "#818cf8",
+                        "on-secondary-fixed": "#0f172a",
+                        "primary-fixed": "#dbeafe",
+                        "surface-bright": "#1e293b",
+                        "surface": "#0a0f18",
+                        "surface-container-lowest": "#06090f",
+                        "surface-container-highest": "#475569",
+                        "on-surface-variant": "#94a3b8",
+                        "background": "#0a0f18",
+                        "error-container": "#450a0a",
+                        "tertiary-container": "#6366f11a",
+                        "primary": "#256af4",
+                        "on-error": "#ffffff",
+                        "primary-container": "#256af41a",
+                        "on-secondary-fixed-variant": "#334155",
+                        "secondary-fixed-dim": "#e2e8f0",
+                        "on-primary-container": "#60a5fa",
+                        "secondary": "#334155",
+                        "on-primary-fixed-variant": "#1d4ed8",
+                        "tertiary-fixed-dim": "#c7d2fe",
+                        "surface-container-low": "#0f172a",
+                        "inverse-surface": "#f1f5f9",
+                        "outline": "#475569",
+                        "secondary-container": "#1e293b",
+                        "surface-tint": "#256af4",
+                        "surface-dim": "#0a0f18",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ef4444",
+                        "tertiary-fixed": "#e0e7ff",
+                        "surface-container": "#1e293b",
+                        "inverse-primary": "#256af4",
+                        "on-error-container": "#fca5a5",
+                        "secondary-fixed": "#f1f5f9"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0f18;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .mesh-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: radial-gradient(circle at 20% 30%, rgba(37, 106, 244, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.1) 0%, transparent 40%);
+            filter: blur(80px);
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.5);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(71, 85, 105, 0.2);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="text-on-surface selection:bg-primary/30">
+    <div class="mesh-gradient"></div>
+    <!-- Parte do Header -->
+    <header class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md shadow-2xl shadow-blue-900/20">
+        <div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary"
+                    style="font-variation-settings: 'FILL' 1;">terminal</span>
+                <span
+                    class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-400 uppercase"></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-blue-500 font-bold border-b-2 border-blue-500 pb-1 text-xs uppercase tracking-widest"
+                    href="#hero">Home</a>
+                <a class="text-slate-400 hover:text-slate-100 transition-colors text-xs uppercase tracking-widest"
+                    href="#stack">Stack</a>
+                <a class="text-slate-400 hover:text-slate-100 transition-colors text-xs uppercase tracking-widest"
+                    href="#jornada">Jornada</a>
+                <a class="text-slate-400 hover:text-slate-100 transition-colors text-xs uppercase tracking-widest"
+                    href="#formacao">Educação</a>
+                <button
+                    class="bg-primary hover:scale-105 transition-transform duration-200 text-on-primary px-6 py-2 rounded-full text-xs font-bold uppercase tracking-wider">Contact</button>
+            </nav>
+        </div>
+    </header>
+    <main class="pt-20">
+
+        <section
+            class="relative min-h-[795px] flex flex-col items-center justify-center text-center px-6 overflow-hidden"
+            id="hero">
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl opacity-20 pointer-events-none">
+                <div class="aspect-square bg-primary rounded-full blur-[120px]"></div>
+            </div>
+            <div class="relative z-10 space-y-8">
+                <div
+                    class="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 px-4 py-2 rounded-full mb-4">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                    </span>
+                    <span class="text-primary text-[10px] font-black uppercase tracking-[0.2em]">1.5 anos de
+                        experiência</span>
+                </div>
+                <h1 class="text-5xl md:text-8xl font-black tracking-tighter leading-[1.1] max-w-5xl mx-auto">
+                    Olá, sou o Óscar Manda <br> <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-indigo-400">
+                        Programador Frontend</span>
+                </h1>
+                <p class="text-on-surface-variant text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-light">
+                    Transformando ideias complexas em interfaces digitais elegantes, performáticas e acessíveis através
+                    da arquitetura de código moderna.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
+                    <button
+                        class="w-full sm:w-auto px-10 py-4 bg-primary text-on-primary rounded-xl font-bold text-sm uppercase tracking-widest shadow-lg shadow-primary/20 hover:scale-105 transition-all">
+                        Ver Projetos
+                    </button>
+                    <button
+                        class="w-full sm:w-auto px-10 py-4 glass-card text-on-surface rounded-xl font-bold text-sm uppercase tracking-widest border border-slate-700 hover:bg-slate-800/50 transition-all">
+                        Download CV
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-8 py-24" id="stack">
+            <div class="mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4">Minha <span
+                        class="text-primary">Stack</span></h2>
+                <div class="h-1 w-20 bg-primary rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Meus Skills -->
+                <div
+                    class="md:col-span-2 glass-card p-10 rounded-2xl flex flex-col justify-between group hover:border-primary/30 transition-all">
+                    <div>
+                        <span
+                            class="text-primary font-bold uppercase tracking-[0.3em] text-[10px]">Especialidades</span>
+                        <h3 class="text-3xl font-bold mt-4 mb-6">Core Skills</h3>
+                        <div class="flex flex-wrap gap-4">
+                            <div
+                                class="flex items-center gap-3 bg-slate-900 px-6 py-4 rounded-xl border border-slate-800">
+                                <span class="material-symbols-outlined text-orange-500">html</span>
+                                <span class="font-bold tracking-tight">HTML5</span>
+                            </div>
+                            <div
+                                class="flex items-center gap-3 bg-slate-900 px-6 py-4 rounded-xl border border-slate-800">
+                                <span class="material-symbols-outlined text-blue-400">css</span>
+                                <span class="font-bold tracking-tight">CSS3 &amp; Tailwind</span>
+                            </div>
+                            <div
+                                class="flex items-center gap-3 bg-slate-900 px-6 py-4 rounded-xl border border-slate-800">
+                                <span class="material-symbols-outlined text-yellow-400">javascript</span>
+                                <span class="font-bold tracking-tight">JavaScript ES6+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="glass-card p-10 rounded-2xl border-l-4 border-l-indigo-500 hover:border-primary/30 transition-all">
+                    <span class="text-indigo-400 font-bold uppercase tracking-[0.3em] text-[10px]">Futuro</span>
+                    <h3 class="text-2xl font-bold mt-4 mb-6">Aprendendo &amp; Explorando</h3>
+                    <ul class="space-y-4">
+                        <li
+                            class="flex items-center gap-3 text-on-surface-variant group-hover:text-on-surface transition-colors">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> React JS &amp; Next JS
+                        </li>
+                        <li class="flex items-center gap-3 text-on-surface-variant">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> Angular &amp; Vue JS
+                        </li>
+                        <li class="flex items-center gap-3 text-on-surface-variant">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> Node JS &amp; TypeScript
+                        </li>
+                        <li class="flex items-center gap-3 text-on-surface-variant">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> API REST
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-surface-container-low/30 py-24" id="jornada">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="flex flex-col md:flex-row gap-16 items-start">
+                    <div class="md:w-1/3 sticky top-32">
+                        <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-6">Jornada <br /><span
+                                class="text-primary">Profissional</span></h2>
+                        <p class="text-on-surface-variant leading-relaxed">
+                            Uma trajetória focada na construção de soluções visuais sólidas e evolução técnica contínua
+                            no ecossistema web.
+                        </p>
+                    </div>
+                    <div class="md:w-2/3 space-y-12">
+
+                        <div class="relative pl-12 border-l border-slate-800 pb-12">
+                            <div
+                                class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary ring-8 ring-primary/10">
+                            </div>
+                            <span class="text-xs font-black text-primary uppercase tracking-widest">2026 -
+                                Presente</span>
+                            <h4 class="text-2xl font-bold mt-2">Frontend Developer</h4>
+                            <span class="text-sm text-on-surface-variant font-medium uppercase tracking-tight">Freelance
+                                / Projetos Pessoais</span>
+                            <p class="mt-4 text-on-surface-variant leading-relaxed font-light">
+                                Foco na criação de interfaces responsivas e otimizadas. Desenvolvimento de SPAs modernas
+                                utilizando as melhores práticas de semântica e acessibilidade.
+                            </p>
+                        </div>
+
+                        <div class="relative pl-12 border-l border-slate-800">
+                            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-700"></div>
+                            <span class="text-xs font-black text-slate-500 uppercase tracking-widest">Meiado de
+                                2024</span>
+                            <h4 class="text-2xl font-bold mt-2">Início da Jornada</h4>
+                            <span class="text-sm text-on-surface-variant font-medium uppercase tracking-tight">Primeiros
+                                passos no desenvolvimento</span>
+                            <p class="mt-4 text-on-surface-variant leading-relaxed font-light">
+                                Transição para o mundo tech, focando intensamente nos fundamentos da web: HTML, CSS e a
+                                lógica essencial do JavaScript.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-8 py-24" id="formacao">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold tracking-tight mb-4"><span
+                        class="text-primary">Certificações concluídas e em curso</span></h2>
+                <p class="text-on-surface-variant max-w-xl mx-auto">Educação técnica certificada por instituições de
+                    renome global e local.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="glass-card p-8 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">verified</span>
+                    </div>
+                    <h5 class="text-xl font-bold mb-2">HCIA DataCom</h5>
+                    <p class="text-sm text-on-surface-variant mb-4 uppercase font-bold tracking-tighter">Huawei Academy
+                    </p>
+                    <p class="text-sm text-on-surface-variant/80 leading-relaxed">Atualmente, estou em fase de conclusão
+                        do curso HCIA Datacom, realizado presencialmente no parque
+                        tecnológico da Huawei, localizado no Talatona. Durante a formação, tenho vindo a desenvolver
+                        conhecimentos sólidos em redes de computadores, incluindo fundamentos de routing e switching,
+                        configuração de equipamentos, protocolos de comunicação, endereçamento IP e resolução de
+                        problemas
+                        em redes. Esta experiência prática tem reforçado não apenas a minha base técnica, mas também a
+                        minha
+                        capacidade de implementar e gerir infraestruturas de rede em cenários reais.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">code</span>
+                    </div>
+                    <h5 class="text-xl font-bold mb-2">Web Programming</h5>
+                    <p class="text-sm text-on-surface-variant mb-4 uppercase font-bold tracking-tighter">42luanda</p>
+                    <p class="text-sm text-on-surface-variant/80 leading-relaxed">Darei início â uma formação intensiva
+                        em programação web focada em tecnologias do ambiente front e
+                        boas práticas de código. A mesma terá duração de 1 semana com a possibilidade de integrar
+                        futuramente, como cadete ou estudante permanente, â 42luanda, a maior escola de programação do
+                        mundo, a primeira na África subsariana, localizada no ISPTEC em Luanda.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">code</span>
+                    </div>
+                    <h5 class="text-xl font-bold mb-2">Programação Frontend</h5>
+                    <p class="text-sm text-on-surface-variant mb-4 uppercase font-bold tracking-tighter">Imersão Dev -
+                        Alura Academy</p>
+                    <p class="text-sm text-on-surface-variant/80 leading-relaxed">Imersão concluida de 1 mês com realce
+                        à tecnologias como Html,Css, Boostrap, e Js, no período de
+                        Janeiro-Fevereiro de 2025 de forma online por uma das maiores academias de tecnologias do
+                        Brasil.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">code</span>
+                    </div>
+                    <h5 class="text-xl font-bold mb-2">Ciência da Computação</h5>
+                    <p class="text-sm text-on-surface-variant mb-4 uppercase font-bold tracking-tighter">CS50x HARVARD -
+                        EDX</p>
+                    <p class="text-sm text-on-surface-variant/80 leading-relaxed">Concluí a formação em Ciência da
+                        Computação através do curso CS50x, oferecido pela Harvard
+                        University, no período de agosto a dezembro de 2023. Durante o curso, desenvolvi uma base sólida
+                        em
+                        programação utilizando principalmente a linguagem C, além de adquirir conhecimentos em
+                        algoritmos,
+                        estruturas de dados, pensamento computacional e resolução de problemas. A formação online também
+                        abrangeu
+                        conceitos fundamentais como memória, compilação, abstração e boas práticas de desenvolvimento,
+                        proporcionando uma compreensão aprofundada de como funcionam os sistemas computacionais e
+                        preparando-me para enfrentar desafios reais na área da tecnologia.</p>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl hover:scale-[1.02] transition-transform">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">translate</span>
+                    </div>
+                    <h5 class="text-xl font-bold mb-2">Inglês Técnico</h5>
+                    <p class="text-sm text-on-surface-variant mb-4 uppercase font-bold tracking-tighter">Africell SA
+                        Scholar</p>
+                    <p class="text-sm text-on-surface-variant/80 leading-relaxed">Atualmente, estou a iniciar um curso
+                        de inglês nível iniciante promovido pela Africell, como parte
+                        das suas iniciativas de responsabilidade social voltadas à formação e capacitação de jovens. A
+                        formação está a ser realizada no AIF Training, localizado no Hotel Kings Tower, no Kinaxixi,
+                        onde
+                        tenho vindo a desenvolver competências básicas de comunicação em inglês, incluindo vocabulário,
+                        compreensão oral e escrita, criando uma base sólida para o meu crescimento académico e
+                        profissional
+                        em um contexto cada vez mais global.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w-full py-12 border-t border-slate-900 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-lg font-bold text-slate-200 tracking-tighter uppercase"></div>
+            <div class="flex gap-8">
+                <a class="material-symbols-outlined text-slate-600 hover:text-blue-500 transition-colors"
+                    href="#">github</a>
+                <a class="material-symbols-outlined text-slate-600 hover:text-blue-500 transition-colors"
+                    href="#">terminal</a>
+                <a class="material-symbols-outlined text-slate-600 hover:text-blue-500 transition-colors"
+                    href="oscarmanda185@gmail.com">Email</a>
+                <a class="material-symbols-outlined text-slate-600 hover:text-blue-500 transition-colors"
+                    href="#">description</a>
+            </div>
+           
+        </div>
+    </footer>
+</body>
+
+</html>
